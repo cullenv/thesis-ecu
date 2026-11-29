@@ -5,3 +5,12 @@ build/
 *.bin
 .vscode/
 build/
+thesis-final-bench1/
+
+build_host/
+build_target/
+*.bin
+*.elf
+*.hex
+*.gcda
+*.gcno

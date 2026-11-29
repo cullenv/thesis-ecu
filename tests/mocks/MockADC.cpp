@@ -8,7 +8,7 @@ void ADC_Init(void) {
     mock().actualCall("ADC_Init");
 }
 
-void ADC_CurrentRead(uint16_t *value) {
+uint16_t ADC_CurrentRead(uint16_t *value) {
     mock().actualCall("ADC_CurrentRead")
           .withOutputParameter("value", value);
 }

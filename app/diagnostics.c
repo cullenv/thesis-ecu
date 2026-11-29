@@ -12,7 +12,7 @@ void Diagnostics_Init(void) {
 FaultStatus_t Diagnostics_GetStatus(DiagnosticID_t id) {
     // ASIL-D using the bounds trick i learned and ensure its within our fault table
     if (id >= MAX_DIAGNOSTICS) {
-        return FAULT_CLEAR; 
+        return STATUS_INACTIVE; 
     }
     
     

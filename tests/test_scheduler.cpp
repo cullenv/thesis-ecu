@@ -29,3 +29,19 @@ TEST(Scheduler, TenMillisecondTaskFiresCorrectly) {
     // Because of Clear-on-Read, if we ask immediately again, it MUST be false
     CHECK_FALSE(Scheduler_Is10msTaskDue());
 }
+
+TEST(Scheduler, OneHundredMillisecondTaskFiresCorrectly)
+{
+    CHECK_FALSE(Scheduler_Is100msTaskDue());
+
+    for (int i = 0; i < 99; i++) {
+        Scheduler_UpdateTick();
+    }
+    CHECK_FALSE(Scheduler_Is100msTaskDue());
+
+    Scheduler_UpdateTick();
+    CHECK_TRUE(Scheduler_Is100msTaskDue());
+
+    // Second read verifies clear-on-read behavior 
+    CHECK_FALSE(Scheduler_Is100msTaskDue());
+}

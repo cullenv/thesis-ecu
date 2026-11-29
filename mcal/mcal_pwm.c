@@ -1,29 +1,41 @@
-#include "hal_pwm.h"
+#include "stm32g474xx.h"
 #include <stdint.h>
-#include "stm32g4xx.h"
 
-#define TIMER_MAX_TICKS 8000U
+void MCAL_PWM_Init(void)
+{
+    /* 1. Enable Clocks for GPIOA and TIM1 */
+    RCC->AHB2ENR |= RCC_AHB2ENR_GPIOAEN;
+    RCC->APB2ENR |= RCC_APB2ENR_TIM1EN;
 
-void PWM_HardwareInit(void) {
+    /* 2. Configure PA8 (TIM1_CH1 -> IN1) and PA9 (TIM1_CH2 -> IN2) as AF6 */
+    GPIOA->MODER &= ~(GPIO_MODER_MODE8_Msk | GPIO_MODER_MODE9_Msk);
+    GPIOA->MODER |=  (2U << GPIO_MODER_MODE8_Pos) | (2U << GPIO_MODER_MODE9_Pos);
 
-    RCC->APB2ENR |= (1U << 11); // clock to timer 1
+    GPIOA->AFR[1] &= ~(GPIO_AFRH_AFSEL8_Msk | GPIO_AFRH_AFSEL9_Msk);
+    GPIOA->AFR[1] |=  (6U << GPIO_AFRH_AFSEL8_Pos) | (6U << GPIO_AFRH_AFSEL9_Pos);
 
-    TIM1->PSC = 0; 
-    TIM1->ARR = 16999U; //10khz using 
+    /* 3. Configure TIM1 for 10 kHz PWM on 16 MHz HSI16 clock (1600 ticks) */
+    TIM1->PSC = 0U;
+    TIM1->ARR = 1599U;
 
-    TIM1->CR1 |= (1U << 0); // timer 1 coutner
+    /* 4. Configure PWM Mode 1 + Preload on both Channel 1 and Channel 2 */
+    TIM1->CCMR1 &= ~(TIM_CCMR1_OC1M_Msk | TIM_CCMR1_OC2M_Msk);
+    TIM1->CCMR1 |=  (6U << TIM_CCMR1_OC1M_Pos) | TIM_CCMR1_OC1PE
+                 |  (6U << TIM_CCMR1_OC2M_Pos) | TIM_CCMR1_OC2PE;
 
+    /* 5. Initialize both channels to 0 (DRV8871 Coast) and latch registers */
+    TIM1->CCR1 = 0U;
+    TIM1->CCR2 = 0U;
+    TIM1->EGR |= TIM_EGR_UG;
 
+    /* 6. Enable CH1, CH2, Main Output Enable (MOE), Auto-Reload Preload, and Counter */
+    TIM1->CCER |= TIM_CCER_CC1E | TIM_CCER_CC2E;
+    TIM1->BDTR |= TIM_BDTR_MOE;
+    TIM1->CR1  |= TIM_CR1_ARPE | TIM_CR1_CEN;
 }
 
-void PWM_SetDutyCycle(float duty_cycle_percent){
-
-    if (duty_cycle_percent > 100.0f){
-        duty_cycle_percent = 100.0f;
-    } else if ( duty_cycle_percent < 0.0f ) {
-        duty_cycle_percent = 0.0f;
-    }
-
-    TIM1->CCR1 = (uint16_t)((duty_cycle_percent/100.0f) * TIMER_MAX_TICKS); //dmmy_hardware_register will turn into the actual ardware register going straight to our mcu
-    
+void MCAL_PWM_SetChannels(uint16_t ch1_ccr, uint16_t ch2_ccr)
+{
+    TIM1->CCR1 = ch1_ccr;
+    TIM1->CCR2 = ch2_ccr;
 }

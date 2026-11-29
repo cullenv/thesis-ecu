@@ -5,54 +5,52 @@
 #include "hal_encoder.h"
 #include "diagnostics.h"
 
-#define MOTOR_PWM_MAX_DUTY   (95.0f)   // REQ-005: Limit duty cycle to protect bootstrap circuit 
-#define MOTOR_PWM_MIN_DUTY  (-95.0f)   // REQ-005: Bidirectional saturation limit 
-#define MOTOR_CONTROL_DT_S   (0.001f)  // REQ-001: 1 ms periodic execution rate 
+// REQ-005: keep duty under 95% so the bootstrap cap has time to recharge
+#define PWM_DUTY_MAX   95.0f
+#define PWM_DUTY_MIN  (-95.0f)
 
-static PI_Controller_t motor_pid;
-static Ramp_t motor_ramp;
-static float driver_target_speed = 0.0f;
+#define CTRL_DT_S  0.001f   // 1 ms task, see REQ-001
 
-void App_MotorControl_Init(void) {
-    // REQ-009: Integral 95% max duty 
-    PID_Init(&motor_pid, 2.0f, 0.5f, MOTOR_PWM_MAX_DUTY);
+static PI_Controller_t pid;
+static Ramp_t ramp;
+static float target_rpm = 0.0f;
 
-    // REQ-008: Rate limiter configured for 1000 RPM max change 
-    Ramp_Init(&motor_ramp, 1.0f, 1.0f);
-    driver_target_speed = 0.0f;
+void App_MotorControl_Init(void)
+{
+    // REQ-009: clamp integrator at 95% so it can't wind up past the duty limit
+    PID_Init(&pid, 2.0f, 0.5f, PWM_DUTY_MAX);
+
+    // REQ-008
+    Ramp_Init(&ramp, 1.0f, 1.0f);
+    target_rpm = 0.0f;
 }
 
-void App_MotorControl_SetTargetSpeed(float speed_rpm) {
-    // REQ-015: Ignore CAN target speed commands if fault is active
+void App_MotorControl_SetTargetSpeed(float speed_rpm)
+{
+    // REQ-015: drop commands while encoder fault is latched
     if (Diagnostics_GetStatus(DTC_ENCODER_LOSS) == STATUS_ACTIVE) {
-        driver_target_speed = 0.0f;
+        target_rpm = 0.0f;
         return;
     }
-    driver_target_speed = speed_rpm;
+    target_rpm = speed_rpm;
 }
 
-void App_MotorControl_Task(void) {
-    // REQ-015: Force safe shutdown and zero command if encoder loss fault is active
+void App_MotorControl_Task(void)
+{
+    // REQ-015: encoder gone -> zero command, output off
     if (Diagnostics_GetStatus(DTC_ENCODER_LOSS) == STATUS_ACTIVE) {
-        driver_target_speed = 0.0f;
+        target_rpm = 0.0f;
         PWM_SetDutyCycle(0.0f);
         return;
     }
 
-    // Rate Limiting: REQ-008 
-    float safe_target = Ramp_Update(&motor_ramp, driver_target_speed);
+    float cmd  = Ramp_Update(&ramp, target_rpm);   // REQ-008
+    float meas = Encoder_GetSpeed();               // REQ-006
+    float u    = PID_Update(&pid, cmd, meas, CTRL_DT_S);  // REQ-001/007
 
-    // Feedback Acquisition: REQ-006 
-    float measured_speed = Encoder_GetSpeed();
+    // REQ-005
+    if (u > PWM_DUTY_MAX)      u = PWM_DUTY_MAX;
+    else if (u < PWM_DUTY_MIN) u = PWM_DUTY_MIN;
 
-    // Control Computation: REQ-001 & REQ-007
-    float control_effort = PID_Update(&motor_pid, safe_target, measured_speed, MOTOR_CONTROL_DT_S);
-
-    // Saturation Clamping: REQ-005 
-    if (control_effort > MOTOR_PWM_MAX_DUTY) {
-        control_effort = MOTOR_PWM_MAX_DUTY;
-    } else if (control_effort < MOTOR_PWM_MIN_DUTY) {
-        control_effort = MOTOR_PWM_MIN_DUTY;
-    }
-    PWM_SetDutyCycle(control_effort);
+    PWM_SetDutyCycle(u);
 }
