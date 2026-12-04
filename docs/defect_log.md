@@ -10,3 +10,10 @@
 | BUG-006 | Application / `motor_control.c` | Unit Testing | `MockPWM_GetLastDutyCycle()` returned 0.0f during  testing. | **Cause:** Calculated `control_effort` was never actually  to the hardware **Fix:** Added `PWM_SetDutyCycle(control_effort);` to the end of the motor control task. |
 
 Current Govcor is 70% NOT GOOD!!!!
+Defect ID	File(s)	Root cause	Resolution & status
+DEF-INT-001	mcal/mcal_encoder.c	Duplicate PWM_HardwareInit / PWM_SetDutyCycle defs — ARM linker collision	Replaced with TIM2 encoder mode 3 on PA0/PA1. Fixed
+DEF-INT-002	mcal/mcal_pwm.c	ARR=16999 didn't match 8000-tick max (capped at 47%); PA8 AF6 and TIM1->BDTR.MOE never set	Set PA8/PA9 to AF6, OC1M/OC2M to PWM mode 1, enabled MOE. Fixed
+DEF-INT-003	mcal/mcal_pwm.c	ARR=16999 assumed 170 MHz PLL, but chip was still on 16 MHz HSI16 — output was 941 Hz not 10 kHz	PSC=0, ARR=1599 for 10.0 kHz on 16 MHz HSI16. Fixed
+DEF-INT-004	mcal/, hal/, CMakeLists.txt	MCAL touched HAL headers directly; mcal_adc.c missing entirely, so the 4-layer split was broken	Split register access into mcal/, scaling into hal/; added mcal_adc.c + hal_adc.c. Fixed
+DEF-INT-005	hal/hal_pwm.h, app/motor_control.c	PWM_SetDutyCycle took uint16_t but motor_control was passing −95.0…+95.0, so reverse drive silently broke	Changed hal_pwm.h, hal_pwm.c, MockPWM.cpp to signed int16_t on PA8/PA9 for the DRV8871. Fixed
+DEF-INT-006	app/diagnostics.c	Out-of-range branch returned FAULT_CLEAR, which doesn't exist (the real symbol is STATUS_INACTIVE)	Switched to STATUS_INACTIVE; linked diagnostics.c into ecu_firmware. Fixed

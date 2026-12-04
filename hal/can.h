@@ -17,4 +17,6 @@ void CAN_Init(void);
 void CAN_Transmit(CAN_Message_t *msg);
 bool CAN_Receive(CAN_Message_t *msg); // Returns true if a new message was received
 
+bool CAN_CheckAndRecoverBusOff(void);
+
 #endif // HAL_CAN_H

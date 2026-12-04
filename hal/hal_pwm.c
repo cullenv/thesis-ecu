@@ -17,14 +17,14 @@ void PWM_SetDutyCycle(int16_t duty_cycle_percent)
         duty_cycle_percent = -100;
     }
 
-    if (duty_cycle_percent > 0) {
-        /* Forward: PWM on PA8 (IN1), 0V on PA9 (IN2) */
-        MCAL_PWM_SetChannels((uint16_t)(duty_cycle_percent * 16), 0U);
-    } else if (duty_cycle_percent < 0) {
-        /* Reverse: 0V on PA8 (IN1), PWM on PA9 (IN2) */
-        MCAL_PWM_SetChannels(0U, (uint16_t)((-duty_cycle_percent) * 16));
+    if (duty_cycle_percent > 0.0f) {
+        // forward: IN1 PWM, IN2 low ( i just probed this and it looking so cool on my multimeter and iwt workign as intended)
+        MCAL_PWM_SetChannels((uint16_t)(duty_cycle_percent * 16.0f), 0U);
+    } else if (duty_cycle_percent < 0.0f) {
+        // reverse: IN1 low, IN2 PWM
+        MCAL_PWM_SetChannels(0U, (uint16_t)(-duty_cycle_percent * 16.0f));
     } else {
-        /* Coast: Both channels off */
+        // zero -> both off (coast)
         MCAL_PWM_SetChannels(0U, 0U);
     }
 }

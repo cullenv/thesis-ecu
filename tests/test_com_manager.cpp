@@ -24,7 +24,7 @@ TEST(ComManagerGroup, SendMotorSpeedSerializesFloatBigEndian) {
 
     // Note: Log Defect #3 in your Defect Log if frame.id is 0x105 instead of REQ-011's 0x101!
     LONGS_EQUAL(0x101, frame.id);
-    LONGS_EQUAL(4, frame.dlc);
+    LONGS_EQUAL(5, frame.dlc);
 
     // Big-endian byte order verification: MSB in data[0], LSB in data[3]
     BYTES_EQUAL(0x44, frame.data[0]);
@@ -37,7 +37,7 @@ TEST(ComManagerGroup, SendZeroMotorSpeedTransmitsAllZeroBytes) {
     COM_SendMotorSpeed(0.0f);
 
     CAN_Message_t frame = MockCAN_GetLastTxFrame();
-    LONGS_EQUAL(4, frame.dlc);
+    LONGS_EQUAL(5, frame.dlc);
     BYTES_EQUAL(0x00, frame.data[0]);
     BYTES_EQUAL(0x00, frame.data[1]);
     BYTES_EQUAL(0x00, frame.data[2]);

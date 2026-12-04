@@ -1,0 +1,18 @@
+VERSION ""
+
+NS_ :
+	SIG_VALTYPE_
+
+BS_:
+
+BU_: Motor_ECU PC_Tester
+
+BO_ 256 TargetSpeed_Cmd: 4 PC_Tester
+ SG_ TargetSpeed_RPM : 7|32@0- (1,0) [-5000|5000] "RPM" Motor_ECU
+
+BO_ 257 ECU_Status: 5 Motor_ECU
+ SG_ ActualSpeed_RPM : 7|32@0- (1,0) [-5000|5000] "RPM" PC_Tester
+ SG_ FaultFlags : 32|8@1+ (1,0) [0|255] "" PC_Tester
+
+SIG_VALTYPE_ 256 TargetSpeed_RPM : 1;
+SIG_VALTYPE_ 257 ActualSpeed_RPM : 1;

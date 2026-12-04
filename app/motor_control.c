@@ -9,16 +9,17 @@
 #define PWM_DUTY_MAX   95.0f
 #define PWM_DUTY_MIN  (-95.0f)
 
-#define CTRL_DT_S  0.001f   // 1 ms task, see REQ-001
+#define CTRL_DT_S  0.01f   // 1 ms task, see REQ-001
 
 static PI_Controller_t pid;
 static Ramp_t ramp;
 static float target_rpm = 0.0f;
+static float last_measured_rpm = 0.0f;
 
 void App_MotorControl_Init(void)
 {
     // REQ-009: clamp integrator at 95% so it can't wind up past the duty limit
-    PID_Init(&pid, 2.0f, 0.5f, PWM_DUTY_MAX);
+    PID_Init(&pid, 2.0f, 3.0f, PWM_DUTY_MAX);
 
     // REQ-008
     Ramp_Init(&ramp, 1.0f, 1.0f);
@@ -48,9 +49,18 @@ void App_MotorControl_Task(void)
     float meas = Encoder_GetSpeed();               // REQ-006
     float u    = PID_Update(&pid, cmd, meas, CTRL_DT_S);  // REQ-001/007
 
+    last_measured_rpm = meas;
     // REQ-005
     if (u > PWM_DUTY_MAX)      u = PWM_DUTY_MAX;
     else if (u < PWM_DUTY_MIN) u = PWM_DUTY_MIN;
 
     PWM_SetDutyCycle(u);
+
+    
+}
+
+
+float App_MotorControl_GetMeasuredSpeed(void)
+{
+    return last_measured_rpm;
 }

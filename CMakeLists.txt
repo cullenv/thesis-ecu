@@ -51,6 +51,7 @@ else()
         app/com_manager.c
         app/pid.c
         app/ramp.c
+        app/com_manager.c
         app/diagnostics.c
         hal/hal_encoder.c
         hal/hal_pwm.c
@@ -62,6 +63,8 @@ else()
         mcal/mcal_encoder.c
         mcal/mcal_systick.c
         mcal/mcal_adc.c
+        mcal/can.c
+
     )
 
     target_include_directories(ecu_firmware PRIVATE ${ECU_INCLUDE_DIRS})

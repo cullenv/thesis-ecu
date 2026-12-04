@@ -7,4 +7,6 @@ void App_MotorControl_SetTargetSpeed(float speed_rpm);
 
 void App_MotorControl_Task(void);
 
+float App_MotorControl_GetMeasuredSpeed(void);
+
 #endif

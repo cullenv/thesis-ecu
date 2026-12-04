@@ -69,4 +69,15 @@ void CAN_Transmit(CAN_Message_t *frame) {
     }
 }
 
+bool CAN_Receive(CAN_Message_t *msg)
+{
+    (void)msg;
+    return false;
+}
+
+bool CAN_CheckAndRecoverBusOff(void)
+{
+    return false;
+}
+
 } // extern "C"

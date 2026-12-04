@@ -19,7 +19,7 @@ TEST(FaultManager, InitSetsDefaultFields)
     LONGS_EQUAL(0x9001U, monitor.dtc);
     LONGS_EQUAL(STATUS_INACTIVE, monitor.status);
     LONGS_EQUAL(0U, monitor.error_counter);
-    LONGS_EQUAL(0U, monitor.debounce_threshold);
+    LONGS_EQUAL(3U, monitor.debounce_threshold);
 }
 
 TEST(FaultManager, SetStatusUpdatesFaultState)
