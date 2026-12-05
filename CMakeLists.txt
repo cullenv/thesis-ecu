@@ -51,12 +51,10 @@ else()
         app/com_manager.c
         app/pid.c
         app/ramp.c
-        app/com_manager.c
         app/diagnostics.c
         hal/hal_encoder.c
         hal/hal_pwm.c
         hal/hal_adc.c
-        mcal/mcal_adc.c
         services/scheduler.c
         services/fault_manager.c
         mcal/mcal_pwm.c
