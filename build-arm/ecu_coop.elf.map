@@ -1,0 +1,1689 @@
+Archive member included to satisfy reference by file (symbol)
+
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fini.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o (__libc_fini_array)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o (memset)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-exit.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o (exit)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-atexit.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o (atexit)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o (__libc_init_array)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-findfp.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-exit.o) (__stdio_exit_handler)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fflush.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-findfp.o) (_fflush_r)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fwalk.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-findfp.o) (_fwalk_sglue)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-stdio.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-findfp.o) (__sread)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-mallocr.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-findfp.o) (_malloc_r)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-readr.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-stdio.o) (_read_r)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-freer.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fflush.o) (_free_r)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-closer.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-stdio.o) (_close_r)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-lseekr.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-stdio.o) (_lseek_r)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-__atexit.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-atexit.o) (__register_exitproc)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-reent.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-readr.o) (errno)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-mlock.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-mallocr.o) (__malloc_lock)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-writer.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-stdio.o) (_write_r)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-impure.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fflush.o) (_impure_ptr)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-sbrkr.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-mallocr.o) (_sbrk_r)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-__call_atexit.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-__atexit.o) (__call_exitprocs)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(close.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-closer.o) (_close)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(lseek.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-lseekr.o) (_lseek)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(read.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-readr.o) (_read)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-sbrkr.o) (_sbrk)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(write.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-writer.o) (_write)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-exit.o) (_exit)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crti.o
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crti.o
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crti.o
+ .data          0x00000000        0x4 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .rodata        0x00000000       0x24 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .text          0x00000000       0x70 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .ARM.extab     0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .ARM.exidx     0x00000000       0x10 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .debug_line    0x00000000       0x75 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .debug_line_str
+                0x00000000       0x82 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .debug_info    0x00000000       0x24 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .debug_abbrev  0x00000000       0x14 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .debug_str     0x00000000       0x91 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .ARM.attributes
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .text          0x00000000       0x14 CMakeFiles/ecu_coop.elf.dir/startup_stm32g474xx.s.obj
+ .data          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/startup_stm32g474xx.s.obj
+ .bss           0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/startup_stm32g474xx.s.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+ .text.SystemCoreClockUpdate
+                0x00000000       0x10 CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+ .data.SystemCoreClock
+                0x00000000        0x4 CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/motor_control.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/motor_control.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/motor_control.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/app/motor_control.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/app/motor_control.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/app/motor_control.c.obj
+ .debug_macro   0x00000000      0xacc CMakeFiles/ecu_coop.elf.dir/app/motor_control.c.obj
+ .debug_macro   0x00000000      0x34e CMakeFiles/ecu_coop.elf.dir/app/motor_control.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .text.COM_SendMotorSpeed
+                0x00000000       0x68 CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .text.COM_IsRxTimeoutActive
+                0x00000000       0x14 CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .debug_macro   0x00000000      0xacc CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .debug_macro   0x00000000      0x34e CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .debug_macro   0x00000000       0x22 CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/pid.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/app/pid.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/app/pid.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/app/pid.c.obj
+ .debug_macro   0x00000000      0xacc CMakeFiles/ecu_coop.elf.dir/app/pid.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/ramp.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/app/ramp.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/app/ramp.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/app/ramp.c.obj
+ .debug_macro   0x00000000      0xacc CMakeFiles/ecu_coop.elf.dir/app/ramp.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/diagnostics.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/diagnostics.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/diagnostics.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/app/diagnostics.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/app/diagnostics.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/app/diagnostics.c.obj
+ .debug_macro   0x00000000      0xacc CMakeFiles/ecu_coop.elf.dir/app/diagnostics.c.obj
+ .debug_macro   0x00000000      0x34e CMakeFiles/ecu_coop.elf.dir/app/diagnostics.c.obj
+ .debug_macro   0x00000000       0x22 CMakeFiles/ecu_coop.elf.dir/app/diagnostics.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/services/fault_manager.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/services/fault_manager.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/services/fault_manager.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/services/fault_manager.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/services/fault_manager.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/services/fault_manager.c.obj
+ .text.Fault_SetStatus
+                0x00000000        0x4 CMakeFiles/ecu_coop.elf.dir/services/fault_manager.c.obj
+ .debug_macro   0x00000000      0xacc CMakeFiles/ecu_coop.elf.dir/services/fault_manager.c.obj
+ .debug_macro   0x00000000      0x34e CMakeFiles/ecu_coop.elf.dir/services/fault_manager.c.obj
+ .debug_macro   0x00000000       0x22 CMakeFiles/ecu_coop.elf.dir/services/fault_manager.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/hal/hal_encoder.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/hal/hal_encoder.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/hal/hal_encoder.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/hal/hal_encoder.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/hal/hal_encoder.c.obj
+ .debug_macro   0x00000000      0xacc CMakeFiles/ecu_coop.elf.dir/hal/hal_encoder.c.obj
+ .debug_macro   0x00000000      0x34e CMakeFiles/ecu_coop.elf.dir/hal/hal_encoder.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/hal/hal_pwm.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/hal/hal_pwm.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/hal/hal_pwm.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/hal/hal_pwm.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/hal/hal_pwm.c.obj
+ .debug_macro   0x00000000      0xacc CMakeFiles/ecu_coop.elf.dir/hal/hal_pwm.c.obj
+ .debug_macro   0x00000000      0x34e CMakeFiles/ecu_coop.elf.dir/hal/hal_pwm.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .text.ADC_CurrentRead
+                0x00000000        0x4 CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_macro   0x00000000      0xacc CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_macro   0x00000000       0x22 CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_macro   0x00000000       0x60 CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_macro   0x00000000       0x2a CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_macro   0x00000000       0x94 CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_macro   0x00000000       0x3c CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_macro   0x00000000       0x34 CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_macro   0x00000000       0x57 CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_macro   0x00000000      0x364 CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_macro   0x00000000       0x16 CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_macro   0x00000000       0x4a CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_macro   0x00000000       0x34 CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_macro   0x00000000       0x10 CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_macro   0x00000000       0x52 CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_macro   0x00000000      0x1de CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_macro   0x00000000      0x34e CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_macro   0x00000000       0x22 CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+ .debug_macro   0x00000000      0xacc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+ .debug_macro   0x00000000       0x28 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+ .debug_macro   0x00000000      0x34e CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+ .debug_macro   0x00000000       0x1c CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+ .debug_macro   0x00000000       0x22 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+ .debug_macro   0x00000000       0xfb CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+ .debug_macro   0x00000000     0x1011 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+ .debug_macro   0x00000000      0x11f CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+ .debug_macro   0x00000000    0x18b8c CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+ .debug_macro   0x00000000      0xacc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+ .debug_macro   0x00000000       0x28 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+ .debug_macro   0x00000000      0x34e CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+ .debug_macro   0x00000000       0x1c CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+ .debug_macro   0x00000000       0x22 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+ .debug_macro   0x00000000       0xfb CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+ .debug_macro   0x00000000     0x1011 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+ .debug_macro   0x00000000      0x11f CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+ .debug_macro   0x00000000    0x18b8c CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+ .text.MCAL_ADC_ReadRaw
+                0x00000000       0x18 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+ .debug_macro   0x00000000      0xacc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+ .debug_macro   0x00000000       0x28 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+ .debug_macro   0x00000000      0x34e CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+ .debug_macro   0x00000000       0x1c CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+ .debug_macro   0x00000000       0x22 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+ .debug_macro   0x00000000       0xfb CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+ .debug_macro   0x00000000     0x1011 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+ .debug_macro   0x00000000      0x11f CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+ .debug_macro   0x00000000    0x18b8c CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+ .debug_macro   0x00000000      0xacc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+ .debug_macro   0x00000000       0x28 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+ .debug_macro   0x00000000      0x34e CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+ .debug_macro   0x00000000       0x1c CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+ .debug_macro   0x00000000       0x22 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+ .debug_macro   0x00000000       0xfb CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+ .debug_macro   0x00000000     0x1011 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+ .debug_macro   0x00000000      0x11f CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+ .debug_macro   0x00000000    0x18b8c CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .debug_macro   0x00000000      0xacc CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .debug_macro   0x00000000      0x34e CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .debug_macro   0x00000000       0x22 CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .debug_macro   0x00000000       0x28 CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .debug_macro   0x00000000       0x1c CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .debug_macro   0x00000000       0x22 CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .debug_macro   0x00000000       0xfb CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .debug_macro   0x00000000     0x1011 CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .debug_macro   0x00000000      0x11f CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .debug_macro   0x00000000    0x18b8c CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .debug_macro   0x00000000      0x190 CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000      0xacc CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000       0x28 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000      0x34e CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000       0x1c CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000       0x22 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000       0xfb CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000     0x1011 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000      0x11f CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000    0x18b8c CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000       0x22 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000       0x60 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000       0x2a CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000       0x94 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000       0x3c CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000       0x34 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000       0x16 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000       0x57 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000       0x9e CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000      0x364 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000      0x112 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000       0x10 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000       0x16 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000       0x4a CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000       0x34 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000       0x10 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000       0x52 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000      0x1de CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000       0x16 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000       0x16 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000      0x170 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000       0x22 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x00000000       0x1c CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/services/scheduler.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/services/scheduler.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/services/scheduler.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/services/scheduler.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/services/scheduler.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/services/scheduler.c.obj
+ .debug_macro   0x00000000      0xacc CMakeFiles/ecu_coop.elf.dir/services/scheduler.c.obj
+ .debug_macro   0x00000000      0x34e CMakeFiles/ecu_coop.elf.dir/services/scheduler.c.obj
+ .debug_macro   0x00000000       0x22 CMakeFiles/ecu_coop.elf.dir/services/scheduler.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+ .group         0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+ .text.MCAL_SysTick_GetTicks
+                0x00000000        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+ .debug_macro   0x00000000      0xacc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+ .debug_macro   0x00000000       0x28 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+ .debug_macro   0x00000000      0x34e CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+ .debug_macro   0x00000000       0x1c CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+ .debug_macro   0x00000000       0x22 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+ .debug_macro   0x00000000       0xfb CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+ .debug_macro   0x00000000     0x1011 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+ .debug_macro   0x00000000      0x11f CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+ .debug_macro   0x00000000    0x18b8c CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+ .text          0x00000000       0x28 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fini.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fini.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fini.o)
+ .debug_info    0x00000000       0xf7 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fini.o)
+ .debug_abbrev  0x00000000       0xcc /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fini.o)
+ .debug_loclists
+                0x00000000       0x42 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fini.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fini.o)
+ .debug_line    0x00000000       0xd2 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fini.o)
+ .debug_str     0x00000000      0x1d0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fini.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fini.o)
+ .debug_frame   0x00000000       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fini.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fini.o)
+ .text          0x00000000       0x9c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
+ .debug_info    0x00000000      0x135 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
+ .debug_abbrev  0x00000000       0xb7 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
+ .debug_loclists
+                0x00000000      0x18a /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
+ .debug_line    0x00000000      0x1a7 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
+ .debug_str     0x00000000      0x1ad /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
+ .debug_frame   0x00000000       0x2c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
+ .text          0x00000000       0x24 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-exit.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-exit.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-exit.o)
+ .debug_info    0x00000000      0x11b /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-exit.o)
+ .debug_abbrev  0x00000000       0xd8 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-exit.o)
+ .debug_loclists
+                0x00000000       0x1b /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-exit.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-exit.o)
+ .debug_line    0x00000000      0x12d /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-exit.o)
+ .debug_str     0x00000000      0x1bf /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-exit.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-exit.o)
+ .debug_frame   0x00000000       0x28 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-exit.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-exit.o)
+ .text          0x00000000        0xc /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-atexit.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-atexit.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-atexit.o)
+ .debug_info    0x00000000      0x11e /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-atexit.o)
+ .debug_abbrev  0x00000000       0xc1 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-atexit.o)
+ .debug_loclists
+                0x00000000       0x2b /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-atexit.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-atexit.o)
+ .debug_line    0x00000000       0xc3 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-atexit.o)
+ .debug_str     0x00000000      0x1d6 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-atexit.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-atexit.o)
+ .debug_frame   0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-atexit.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-atexit.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)
+ .text          0x00000000      0x224 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-findfp.o)
+ .data          0x00000000        0xc /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-findfp.o)
+ .bss           0x00000000      0x13c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-findfp.o)
+ .debug_info    0x00000000      0xe8c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-findfp.o)
+ .debug_abbrev  0x00000000      0x408 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-findfp.o)
+ .debug_loclists
+                0x00000000      0x1d0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-findfp.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-findfp.o)
+ .debug_rnglists
+                0x00000000       0x77 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-findfp.o)
+ .debug_line    0x00000000      0x4fc /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-findfp.o)
+ .debug_str     0x00000000      0x6bf /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-findfp.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-findfp.o)
+ .debug_frame   0x00000000       0xf4 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-findfp.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-findfp.o)
+ .text          0x00000000      0x1a8 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fflush.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fflush.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fflush.o)
+ .debug_info    0x00000000      0xa33 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fflush.o)
+ .debug_abbrev  0x00000000      0x2e4 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fflush.o)
+ .debug_loclists
+                0x00000000      0x323 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fflush.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fflush.o)
+ .debug_rnglists
+                0x00000000       0x5e /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fflush.o)
+ .debug_line    0x00000000      0x43e /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fflush.o)
+ .debug_str     0x00000000      0x543 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fflush.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fflush.o)
+ .debug_frame   0x00000000       0x8c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fflush.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fflush.o)
+ .text          0x00000000       0x44 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fwalk.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fwalk.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fwalk.o)
+ .debug_info    0x00000000      0x7c8 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fwalk.o)
+ .debug_abbrev  0x00000000      0x19b /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fwalk.o)
+ .debug_loclists
+                0x00000000       0x87 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fwalk.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fwalk.o)
+ .debug_line    0x00000000      0x1d1 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fwalk.o)
+ .debug_str     0x00000000      0x4cc /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fwalk.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fwalk.o)
+ .debug_frame   0x00000000       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fwalk.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-fwalk.o)
+ .text          0x00000000       0x94 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-stdio.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-stdio.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-stdio.o)
+ .debug_info    0x00000000      0xa80 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-stdio.o)
+ .debug_abbrev  0x00000000      0x224 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-stdio.o)
+ .debug_loclists
+                0x00000000      0x23b /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-stdio.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-stdio.o)
+ .debug_line    0x00000000      0x229 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-stdio.o)
+ .debug_str     0x00000000      0x529 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-stdio.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-stdio.o)
+ .debug_frame   0x00000000       0x8c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-stdio.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-stdio.o)
+ .text          0x00000000      0x148 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-mallocr.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-mallocr.o)
+ .bss           0x00000000        0x8 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-mallocr.o)
+ .debug_info    0x00000000      0x9b6 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-mallocr.o)
+ .debug_abbrev  0x00000000      0x24a /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-mallocr.o)
+ .debug_loclists
+                0x00000000      0x263 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-mallocr.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-mallocr.o)
+ .debug_rnglists
+                0x00000000       0x1e /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-mallocr.o)
+ .debug_line    0x00000000      0x446 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-mallocr.o)
+ .debug_str     0x00000000      0x59d /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-mallocr.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-mallocr.o)
+ .debug_frame   0x00000000       0x50 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-mallocr.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-mallocr.o)
+ .text          0x00000000       0x2c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-readr.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-readr.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-readr.o)
+ .debug_info    0x00000000      0x7b5 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-readr.o)
+ .debug_abbrev  0x00000000      0x1b0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-readr.o)
+ .debug_loclists
+                0x00000000       0x9e /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-readr.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-readr.o)
+ .debug_line    0x00000000      0x198 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-readr.o)
+ .debug_str     0x00000000      0x4c0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-readr.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-readr.o)
+ .debug_frame   0x00000000       0x2c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-readr.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-readr.o)
+ .text          0x00000000       0xbc /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-freer.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-freer.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-freer.o)
+ .debug_info    0x00000000      0x87f /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-freer.o)
+ .debug_abbrev  0x00000000      0x249 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-freer.o)
+ .debug_loclists
+                0x00000000      0x164 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-freer.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-freer.o)
+ .debug_rnglists
+                0x00000000       0x13 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-freer.o)
+ .debug_line    0x00000000      0x2c3 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-freer.o)
+ .debug_str     0x00000000      0x53c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-freer.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-freer.o)
+ .debug_frame   0x00000000       0x58 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-freer.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-freer.o)
+ .text          0x00000000       0x24 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-closer.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-closer.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-closer.o)
+ .debug_info    0x00000000      0x753 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-closer.o)
+ .debug_abbrev  0x00000000      0x1b0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-closer.o)
+ .debug_loclists
+                0x00000000       0x4b /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-closer.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-closer.o)
+ .debug_line    0x00000000      0x193 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-closer.o)
+ .debug_str     0x00000000      0x4b2 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-closer.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-closer.o)
+ .debug_frame   0x00000000       0x2c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-closer.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-closer.o)
+ .text          0x00000000       0x2c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-lseekr.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-lseekr.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-lseekr.o)
+ .debug_info    0x00000000      0x79e /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-lseekr.o)
+ .debug_abbrev  0x00000000      0x1c4 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-lseekr.o)
+ .debug_loclists
+                0x00000000       0x9e /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-lseekr.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-lseekr.o)
+ .debug_line    0x00000000      0x199 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-lseekr.o)
+ .debug_str     0x00000000      0x4c0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-lseekr.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-lseekr.o)
+ .debug_frame   0x00000000       0x2c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-lseekr.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-lseekr.o)
+ .text          0x00000000       0xac /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-__atexit.o)
+ .data          0x00000000        0x4 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-__atexit.o)
+ .bss           0x00000000       0x8c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-__atexit.o)
+ .debug_info    0x00000000      0x278 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-__atexit.o)
+ .debug_abbrev  0x00000000      0x1d4 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-__atexit.o)
+ .debug_loclists
+                0x00000000      0x127 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-__atexit.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-__atexit.o)
+ .debug_line    0x00000000      0x1fa /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-__atexit.o)
+ .debug_str     0x00000000      0x289 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-__atexit.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-__atexit.o)
+ .debug_frame   0x00000000       0x38 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-__atexit.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-__atexit.o)
+ .text          0x00000000       0xd4 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-reent.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-reent.o)
+ .bss           0x00000000        0x4 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-reent.o)
+ .debug_info    0x00000000      0x89f /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-reent.o)
+ .debug_abbrev  0x00000000      0x1ee /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-reent.o)
+ .debug_loclists
+                0x00000000       0x80 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-reent.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-reent.o)
+ .debug_line    0x00000000      0x27b /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-reent.o)
+ .debug_str     0x00000000      0x4db /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-reent.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-reent.o)
+ .debug_frame   0x00000000       0x40 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-reent.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-reent.o)
+ .text          0x00000000        0x8 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-mlock.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-mlock.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-mlock.o)
+ .debug_info    0x00000000      0x71c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-mlock.o)
+ .debug_abbrev  0x00000000      0x192 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-mlock.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-mlock.o)
+ .debug_line    0x00000000      0x153 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-mlock.o)
+ .debug_str     0x00000000      0x4da /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-mlock.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-mlock.o)
+ .debug_frame   0x00000000       0x30 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-mlock.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-mlock.o)
+ .text          0x00000000       0x2c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-writer.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-writer.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-writer.o)
+ .debug_info    0x00000000      0x7bb /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-writer.o)
+ .debug_abbrev  0x00000000      0x1b5 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-writer.o)
+ .debug_loclists
+                0x00000000       0x9e /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-writer.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-writer.o)
+ .debug_line    0x00000000      0x199 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-writer.o)
+ .debug_str     0x00000000      0x4c2 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-writer.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-writer.o)
+ .debug_frame   0x00000000       0x2c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-writer.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-writer.o)
+ .text          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-impure.o)
+ .data          0x00000000       0x50 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-impure.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-impure.o)
+ .debug_info    0x00000000      0x70b /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-impure.o)
+ .debug_abbrev  0x00000000      0x149 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-impure.o)
+ .debug_aranges
+                0x00000000       0x18 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-impure.o)
+ .debug_line    0x00000000       0xe7 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-impure.o)
+ .debug_str     0x00000000      0x4bc /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-impure.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-impure.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-impure.o)
+ .text          0x00000000       0x24 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-sbrkr.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-sbrkr.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-sbrkr.o)
+ .debug_info    0x00000000      0x778 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-sbrkr.o)
+ .debug_abbrev  0x00000000      0x1da /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-sbrkr.o)
+ .debug_loclists
+                0x00000000       0x4b /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-sbrkr.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-sbrkr.o)
+ .debug_line    0x00000000      0x193 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-sbrkr.o)
+ .debug_str     0x00000000      0x4c5 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-sbrkr.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-sbrkr.o)
+ .debug_frame   0x00000000       0x2c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-sbrkr.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-sbrkr.o)
+ .text          0x00000000       0xd4 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-__call_atexit.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-__call_atexit.o)
+ .bss           0x00000000        0x4 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-__call_atexit.o)
+ .debug_info    0x00000000      0x26d /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-__call_atexit.o)
+ .debug_abbrev  0x00000000      0x17a /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-__call_atexit.o)
+ .debug_loclists
+                0x00000000      0x184 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-__call_atexit.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-__call_atexit.o)
+ .debug_rnglists
+                0x00000000       0x29 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-__call_atexit.o)
+ .debug_line    0x00000000      0x235 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-__call_atexit.o)
+ .debug_str     0x00000000      0x257 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-__call_atexit.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-__call_atexit.o)
+ .debug_frame   0x00000000       0x44 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-__call_atexit.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-__call_atexit.o)
+ .text          0x00000000       0x10 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(close.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(close.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(close.o)
+ .gnu.warning._close
+                0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(close.o)
+ .debug_info    0x00000000       0xde /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(close.o)
+ .debug_abbrev  0x00000000       0x96 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(close.o)
+ .debug_loclists
+                0x00000000       0x24 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(close.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(close.o)
+ .debug_line    0x00000000       0x6d /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(close.o)
+ .debug_str     0x00000000      0x198 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(close.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(close.o)
+ .debug_frame   0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(close.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(close.o)
+ .text          0x00000000       0x10 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(lseek.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(lseek.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(lseek.o)
+ .gnu.warning._lseek
+                0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(lseek.o)
+ .debug_info    0x00000000      0x100 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(lseek.o)
+ .debug_abbrev  0x00000000       0xbb /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(lseek.o)
+ .debug_loclists
+                0x00000000       0x3c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(lseek.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(lseek.o)
+ .debug_line    0x00000000       0x6e /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(lseek.o)
+ .debug_str     0x00000000      0x196 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(lseek.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(lseek.o)
+ .debug_frame   0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(lseek.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(lseek.o)
+ .text          0x00000000       0x10 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(read.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(read.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(read.o)
+ .gnu.warning._read
+                0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(read.o)
+ .debug_info    0x00000000      0x106 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(read.o)
+ .debug_abbrev  0x00000000       0xc4 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(read.o)
+ .debug_loclists
+                0x00000000       0x3c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(read.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(read.o)
+ .debug_line    0x00000000       0x6d /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(read.o)
+ .debug_str     0x00000000      0x193 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(read.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(read.o)
+ .debug_frame   0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(read.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(read.o)
+ .text          0x00000000       0x1c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+ .bss           0x00000000        0x4 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+ .debug_info    0x00000000       0xac /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+ .debug_abbrev  0x00000000       0xa3 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+ .debug_loclists
+                0x00000000       0x30 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+ .debug_line    0x00000000       0x76 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+ .debug_str     0x00000000      0x11d /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+ .debug_frame   0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(sbrk.o)
+ .text          0x00000000       0x10 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(write.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(write.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(write.o)
+ .gnu.warning._write
+                0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(write.o)
+ .debug_info    0x00000000      0x106 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(write.o)
+ .debug_abbrev  0x00000000       0xc4 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(write.o)
+ .debug_loclists
+                0x00000000       0x3c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(write.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(write.o)
+ .debug_line    0x00000000       0x6e /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(write.o)
+ .debug_str     0x00000000      0x196 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(write.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(write.o)
+ .debug_frame   0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(write.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(write.o)
+ .text          0x00000000        0x4 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+ .debug_info    0x00000000       0xa4 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+ .debug_abbrev  0x00000000       0x69 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+ .debug_loclists
+                0x00000000       0x14 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+ .debug_line    0x00000000       0x61 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+ .debug_str     0x00000000      0x169 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+ .debug_frame   0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+ .ARM.attributes
+                0x00000000       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a(_exit.o)
+ .text          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crtend.o
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crtend.o
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crtend.o
+ .rodata        0x00000000       0x24 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crtend.o
+ .eh_frame      0x00000000        0x4 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crtend.o
+ .text          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crtn.o
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crtn.o
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crtn.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+RAM              0x20000000         0x00020000         xrw
+FLASH            0x08000000         0x00080000         xr
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crti.o
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+LOAD CMakeFiles/ecu_coop.elf.dir/startup_stm32g474xx.s.obj
+LOAD CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+LOAD CMakeFiles/ecu_coop.elf.dir/app/motor_control.c.obj
+LOAD CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+LOAD CMakeFiles/ecu_coop.elf.dir/app/pid.c.obj
+LOAD CMakeFiles/ecu_coop.elf.dir/app/ramp.c.obj
+LOAD CMakeFiles/ecu_coop.elf.dir/app/diagnostics.c.obj
+LOAD CMakeFiles/ecu_coop.elf.dir/services/fault_manager.c.obj
+LOAD CMakeFiles/ecu_coop.elf.dir/hal/hal_encoder.c.obj
+LOAD CMakeFiles/ecu_coop.elf.dir/hal/hal_pwm.c.obj
+LOAD CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+LOAD CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+LOAD CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+LOAD CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+LOAD CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+LOAD CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+LOAD CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+LOAD CMakeFiles/ecu_coop.elf.dir/services/scheduler.c.obj
+LOAD CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+START GROUP
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/libgcc.a
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a
+END GROUP
+START GROUP
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/libgcc.a
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a
+END GROUP
+START GROUP
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/libgcc.a
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a
+END GROUP
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crtend.o
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crtn.o
+                0x20020000                        _estack = (ORIGIN (RAM) + LENGTH (RAM))
+                0x2001fc00                        _sstack = (_estack - _Min_Stack_Size)
+                0x00000200                        _Min_Heap_Size = 0x200
+                0x00000400                        _Min_Stack_Size = 0x400
+
+.isr_vector     0x08000000      0x1d8
+                0x08000000                        . = ALIGN (0x4)
+ *(.isr_vector)
+ .isr_vector    0x08000000      0x1d8 CMakeFiles/ecu_coop.elf.dir/startup_stm32g474xx.s.obj
+                0x08000000                g_pfnVectors
+                0x080001d8                        . = ALIGN (0x4)
+
+.text           0x080001d8      0xad8
+                0x080001d8                        . = ALIGN (0x4)
+ *(.text)
+ .text          0x080001d8       0x88 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .text          0x08000260       0x50 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)
+                0x08000260                __libc_init_array
+ *(.text*)
+ .text.Reset_Handler
+                0x080002b0       0x50 CMakeFiles/ecu_coop.elf.dir/startup_stm32g474xx.s.obj
+                0x080002b0                Reset_Handler
+ .text.Default_Handler
+                0x08000300        0x2 CMakeFiles/ecu_coop.elf.dir/startup_stm32g474xx.s.obj
+                0x08000300                RTC_Alarm_IRQHandler
+                0x08000300                EXTI2_IRQHandler
+                0x08000300                TIM8_TRG_COM_IRQHandler
+                0x08000300                TIM8_CC_IRQHandler
+                0x08000300                HRTIM1_Master_IRQHandler
+                0x08000300                DebugMon_Handler
+                0x08000300                SPI4_IRQHandler
+                0x08000300                FDCAN3_IT0_IRQHandler
+                0x08000300                TIM1_CC_IRQHandler
+                0x08000300                HardFault_Handler
+                0x08000300                HRTIM1_FLT_IRQHandler
+                0x08000300                HRTIM1_TIMF_IRQHandler
+                0x08000300                USB_HP_IRQHandler
+                0x08000300                CORDIC_IRQHandler
+                0x08000300                HRTIM1_TIMD_IRQHandler
+                0x08000300                PendSV_Handler
+                0x08000300                DMA2_Channel8_IRQHandler
+                0x08000300                NMI_Handler
+                0x08000300                EXTI3_IRQHandler
+                0x08000300                I2C3_ER_IRQHandler
+                0x08000300                EXTI0_IRQHandler
+                0x08000300                I2C2_EV_IRQHandler
+                0x08000300                FPU_IRQHandler
+                0x08000300                FDCAN1_IT1_IRQHandler
+                0x08000300                TIM1_UP_TIM16_IRQHandler
+                0x08000300                UsageFault_Handler
+                0x08000300                ADC1_2_IRQHandler
+                0x08000300                HRTIM1_TIME_IRQHandler
+                0x08000300                SPI1_IRQHandler
+                0x08000300                TIM6_DAC_IRQHandler
+                0x08000300                HRTIM1_TIMC_IRQHandler
+                0x08000300                TIM8_UP_IRQHandler
+                0x08000300                DMA2_Channel2_IRQHandler
+                0x08000300                DMA1_Channel4_IRQHandler
+                0x08000300                TIM20_TRG_COM_IRQHandler
+                0x08000300                USART3_IRQHandler
+                0x08000300                DMA1_Channel7_IRQHandler
+                0x08000300                UART5_IRQHandler
+                0x08000300                ADC3_IRQHandler
+                0x08000300                TIM4_IRQHandler
+                0x08000300                DMA2_Channel1_IRQHandler
+                0x08000300                QUADSPI_IRQHandler
+                0x08000300                I2C1_EV_IRQHandler
+                0x08000300                DMA1_Channel6_IRQHandler
+                0x08000300                UART4_IRQHandler
+                0x08000300                DMA2_Channel4_IRQHandler
+                0x08000300                TIM3_IRQHandler
+                0x08000300                RCC_IRQHandler
+                0x08000300                TIM20_UP_IRQHandler
+                0x08000300                DMA1_Channel1_IRQHandler
+                0x08000300                Default_Handler
+                0x08000300                DMA2_Channel7_IRQHandler
+                0x08000300                RTC_TAMP_LSECSS_IRQHandler
+                0x08000300                FMAC_IRQHandler
+                0x08000300                EXTI15_10_IRQHandler
+                0x08000300                DMA1_Channel8_IRQHandler
+                0x08000300                HRTIM1_TIMA_IRQHandler
+                0x08000300                TIM7_DAC_IRQHandler
+                0x08000300                FDCAN3_IT1_IRQHandler
+                0x08000300                TIM5_IRQHandler
+                0x08000300                UCPD1_IRQHandler
+                0x08000300                I2C3_EV_IRQHandler
+                0x08000300                EXTI9_5_IRQHandler
+                0x08000300                RTC_WKUP_IRQHandler
+                0x08000300                PVD_PVM_IRQHandler
+                0x08000300                SPI2_IRQHandler
+                0x08000300                MemManage_Handler
+                0x08000300                ADC5_IRQHandler
+                0x08000300                SVC_Handler
+                0x08000300                DMA2_Channel5_IRQHandler
+                0x08000300                CRS_IRQHandler
+                0x08000300                DMA1_Channel5_IRQHandler
+                0x08000300                USB_LP_IRQHandler
+                0x08000300                EXTI4_IRQHandler
+                0x08000300                RNG_IRQHandler
+                0x08000300                HRTIM1_TIMB_IRQHandler
+                0x08000300                TIM1_TRG_COM_TIM17_IRQHandler
+                0x08000300                FDCAN2_IT1_IRQHandler
+                0x08000300                DMA1_Channel3_IRQHandler
+                0x08000300                ADC4_IRQHandler
+                0x08000300                WWDG_IRQHandler
+                0x08000300                I2C4_EV_IRQHandler
+                0x08000300                FDCAN2_IT0_IRQHandler
+                0x08000300                LPUART1_IRQHandler
+                0x08000300                DMA2_Channel6_IRQHandler
+                0x08000300                FDCAN1_IT0_IRQHandler
+                0x08000300                TIM2_IRQHandler
+                0x08000300                COMP7_IRQHandler
+                0x08000300                COMP1_2_3_IRQHandler
+                0x08000300                EXTI1_IRQHandler
+                0x08000300                USART2_IRQHandler
+                0x08000300                COMP4_5_6_IRQHandler
+                0x08000300                TIM20_BRK_IRQHandler
+                0x08000300                I2C2_ER_IRQHandler
+                0x08000300                DMA1_Channel2_IRQHandler
+                0x08000300                TIM8_BRK_IRQHandler
+                0x08000300                FLASH_IRQHandler
+                0x08000300                TIM20_CC_IRQHandler
+                0x08000300                BusFault_Handler
+                0x08000300                USART1_IRQHandler
+                0x08000300                SPI3_IRQHandler
+                0x08000300                I2C1_ER_IRQHandler
+                0x08000300                FMC_IRQHandler
+                0x08000300                LPTIM1_IRQHandler
+                0x08000300                DMAMUX_OVR_IRQHandler
+                0x08000300                I2C4_ER_IRQHandler
+                0x08000300                USBWakeUp_IRQHandler
+                0x08000300                SAI1_IRQHandler
+                0x08000300                DMA2_Channel3_IRQHandler
+                0x08000300                TIM1_BRK_TIM15_IRQHandler
+ *fill*         0x08000302        0x2 
+ .text.SystemInit
+                0x08000304       0x14 CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+                0x08000304                SystemInit
+ .text.App_MotorControl_Init
+                0x08000318       0x3c CMakeFiles/ecu_coop.elf.dir/app/motor_control.c.obj
+                0x08000318                App_MotorControl_Init
+ .text.App_MotorControl_SetTargetSpeed
+                0x08000354       0x2c CMakeFiles/ecu_coop.elf.dir/app/motor_control.c.obj
+                0x08000354                App_MotorControl_SetTargetSpeed
+ .text.App_MotorControl_Task
+                0x08000380       0xb8 CMakeFiles/ecu_coop.elf.dir/app/motor_control.c.obj
+                0x08000380                App_MotorControl_Task
+ .text.App_MotorControl_GetMeasuredSpeed
+                0x08000438        0xc CMakeFiles/ecu_coop.elf.dir/app/motor_control.c.obj
+                0x08000438                App_MotorControl_GetMeasuredSpeed
+ .text.COM_Init
+                0x08000444       0x28 CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+                0x08000444                COM_Init
+ .text.COM_ProcessRx
+                0x0800046c       0x78 CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+                0x0800046c                COM_ProcessRx
+ .text.COM_SendStatus
+                0x080004e4       0x64 CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+                0x080004e4                COM_SendStatus
+ .text.COM_GetTargetSpeed
+                0x08000548        0xc CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+                0x08000548                COM_GetTargetSpeed
+ .text.PID_Init
+                0x08000554       0x14 CMakeFiles/ecu_coop.elf.dir/app/pid.c.obj
+                0x08000554                PID_Init
+ .text.PID_Update
+                0x08000568       0x50 CMakeFiles/ecu_coop.elf.dir/app/pid.c.obj
+                0x08000568                PID_Update
+ .text.Ramp_Init
+                0x080005b8       0x10 CMakeFiles/ecu_coop.elf.dir/app/ramp.c.obj
+                0x080005b8                Ramp_Init
+ .text.Ramp_Update
+                0x080005c8       0x58 CMakeFiles/ecu_coop.elf.dir/app/ramp.c.obj
+                0x080005c8                Ramp_Update
+ .text.Diagnostics_Init
+                0x08000620       0x38 CMakeFiles/ecu_coop.elf.dir/app/diagnostics.c.obj
+                0x08000620                Diagnostics_Init
+ .text.Diagnostics_GetStatus
+                0x08000658       0x1c CMakeFiles/ecu_coop.elf.dir/app/diagnostics.c.obj
+                0x08000658                Diagnostics_GetStatus
+ .text.Fault_Init
+                0x08000674        0xc CMakeFiles/ecu_coop.elf.dir/services/fault_manager.c.obj
+                0x08000674                Fault_Init
+ .text.Fault_Update
+                0x08000680       0x20 CMakeFiles/ecu_coop.elf.dir/services/fault_manager.c.obj
+                0x08000680                Fault_Update
+ .text.Encoder_HardwareInit
+                0x080006a0        0x4 CMakeFiles/ecu_coop.elf.dir/hal/hal_encoder.c.obj
+                0x080006a0                Encoder_HardwareInit
+ .text.Encoder_GetSpeed
+                0x080006a4       0x24 CMakeFiles/ecu_coop.elf.dir/hal/hal_encoder.c.obj
+                0x080006a4                Encoder_GetSpeed
+ .text.PWM_HardwareInit
+                0x080006c8        0x4 CMakeFiles/ecu_coop.elf.dir/hal/hal_pwm.c.obj
+                0x080006c8                PWM_HardwareInit
+ .text.PWM_SetDutyCycle
+                0x080006cc       0x68 CMakeFiles/ecu_coop.elf.dir/hal/hal_pwm.c.obj
+                0x080006cc                PWM_SetDutyCycle
+ .text.ADC_Init
+                0x08000734        0x4 CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+                0x08000734                ADC_Init
+ .text.MCAL_PWM_Init
+                0x08000738       0x90 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+                0x08000738                MCAL_PWM_Init
+ .text.MCAL_PWM_SetChannels
+                0x080007c8        0xc CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+                0x080007c8                MCAL_PWM_SetChannels
+ .text.MCAL_Encoder_Init
+                0x080007d4       0x8c CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+                0x080007d4                MCAL_Encoder_Init
+ .text.MCAL_Encoder_GetDelta
+                0x08000860       0x18 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+                0x08000860                MCAL_Encoder_GetDelta
+ .text.MCAL_ADC_Init
+                0x08000878       0xa8 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+                0x08000878                MCAL_ADC_Init
+ .text.MCAL_DebugLED_Init
+                0x08000920       0x2c CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+                0x08000920                MCAL_DebugLED_Init
+ .text.MCAL_DebugLED_Toggle
+                0x0800094c       0x10 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+                0x0800094c                MCAL_DebugLED_Toggle
+ .text.CAN_Init
+                0x0800095c       0xe0 CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+                0x0800095c                CAN_Init
+ .text.CAN_Transmit
+                0x08000a3c       0x68 CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+                0x08000a3c                CAN_Transmit
+ .text.CAN_Receive
+                0x08000aa4       0x98 CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+                0x08000aa4                CAN_Receive
+ .text.CAN_CheckAndRecoverBusOff
+                0x08000b3c       0x1c CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+                0x08000b3c                CAN_CheckAndRecoverBusOff
+ .text.startup.main
+                0x08000b58       0x68 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+                0x08000b58                main
+ .text.Scheduler_Init
+                0x08000bc0       0x2c CMakeFiles/ecu_coop.elf.dir/services/scheduler.c.obj
+                0x08000bc0                Scheduler_Init
+ .text.Scheduler_UpdateTick
+                0x08000bec       0x48 CMakeFiles/ecu_coop.elf.dir/services/scheduler.c.obj
+                0x08000bec                Scheduler_UpdateTick
+ .text.Scheduler_Is10msTaskDue
+                0x08000c34       0x10 CMakeFiles/ecu_coop.elf.dir/services/scheduler.c.obj
+                0x08000c34                Scheduler_Is10msTaskDue
+ .text.Scheduler_Is100msTaskDue
+                0x08000c44       0x10 CMakeFiles/ecu_coop.elf.dir/services/scheduler.c.obj
+                0x08000c44                Scheduler_Is100msTaskDue
+ .text.MCAL_SysTick_Init
+                0x08000c54       0x34 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+                0x08000c54                MCAL_SysTick_Init
+ .text.SysTick_Handler
+                0x08000c88       0x10 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+                0x08000c88                SysTick_Handler
+ *(.glue_7)
+ .glue_7        0x08000c98        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x08000c98        0x0 linker stubs
+ *(.eh_frame)
+ .eh_frame      0x08000c98        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+ *(.init)
+ .init          0x08000c98        0x4 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crti.o
+                0x08000c98                _init
+ .init          0x08000c9c        0x8 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crtn.o
+ *(.fini)
+ .fini          0x08000ca4        0x4 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crti.o
+                0x08000ca4                _fini
+ .fini          0x08000ca8        0x8 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crtn.o
+                0x08000cb0                        . = ALIGN (0x4)
+                0x08000cb0                        _etext = .
+
+.vfp11_veneer   0x08000cb0        0x0
+ .vfp11_veneer  0x08000cb0        0x0 linker stubs
+
+.v4_bx          0x08000cb0        0x0
+ .v4_bx         0x08000cb0        0x0 linker stubs
+
+.iplt           0x08000cb0        0x0
+ .iplt          0x08000cb0        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+
+.rodata         0x08000cb0        0x0
+                0x08000cb0                        . = ALIGN (0x4)
+ *(.rodata)
+ *(.rodata*)
+                0x08000cb0                        . = ALIGN (0x4)
+
+.ARM.extab      0x08000cb0        0x0
+                0x08000cb0                        . = ALIGN (0x4)
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+                0x08000cb0                        . = ALIGN (0x4)
+
+.ARM            0x08000cb0        0x0
+                0x08000cb0                        . = ALIGN (0x4)
+                0x08000cb0                        __exidx_start = .
+ *(.ARM.exidx*)
+                0x08000cb0                        __exidx_end = .
+                0x08000cb0                        . = ALIGN (0x4)
+
+.preinit_array  0x08000cb0        0x0
+                0x08000cb0                        . = ALIGN (0x4)
+                0x08000cb0                        PROVIDE (__preinit_array_start = .)
+ *(.preinit_array*)
+                0x08000cb0                        PROVIDE (__preinit_array_end = .)
+                0x08000cb0                        . = ALIGN (0x4)
+
+.init_array     0x08000cb0        0x4
+                0x08000cb0                        . = ALIGN (0x4)
+                0x08000cb0                        PROVIDE (__init_array_start = .)
+ *(SORT_BY_NAME(.init_array.*))
+ *(.init_array*)
+ .init_array    0x08000cb0        0x4 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+                0x08000cb4                        PROVIDE (__init_array_end = .)
+                0x08000cb4                        . = ALIGN (0x4)
+
+.fini_array     0x08000cb4        0x4
+                0x08000cb4                        . = ALIGN (0x4)
+                0x08000cb4                        PROVIDE (__fini_array_start = .)
+ *(SORT_BY_NAME(.fini_array.*))
+ *(.fini_array*)
+ .fini_array    0x08000cb4        0x4 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+                0x08000cb8                        PROVIDE (__fini_array_end = .)
+                0x08000cb8                        . = ALIGN (0x4)
+                0x08000cb8                        _sidata = LOADADDR (.data)
+
+.rel.dyn        0x08000cb8        0x0
+ .rel.iplt      0x08000cb8        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+
+.data           0x20000000        0x0 load address 0x08000cb8
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _sdata = .
+ *(.data)
+ *(.data*)
+ *(.RamFunc)
+ *(.RamFunc*)
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _edata = .
+
+.tm_clone_table
+                0x20000000        0x0 load address 0x08000cb8
+ .tm_clone_table
+                0x20000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .tm_clone_table
+                0x20000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crtend.o
+
+.igot.plt       0x20000000        0x0 load address 0x08000cb8
+ .igot.plt      0x20000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+                0x20000000                        . = ALIGN (0x4)
+
+.bss            0x20000000       0x84 load address 0x08000cb8
+                0x20000000                        _sbss = .
+                0x20000000                        __bss_start__ = _sbss
+ *(.bss)
+ .bss           0x20000000       0x1c /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+ *(.bss*)
+ .bss.last_measured_rpm
+                0x2000001c        0x4 CMakeFiles/ecu_coop.elf.dir/app/motor_control.c.obj
+ .bss.target_rpm
+                0x20000020        0x4 CMakeFiles/ecu_coop.elf.dir/app/motor_control.c.obj
+ .bss.ramp      0x20000024        0xc CMakeFiles/ecu_coop.elf.dir/app/motor_control.c.obj
+ .bss.pid       0x20000030       0x10 CMakeFiles/ecu_coop.elf.dir/app/motor_control.c.obj
+ .bss.bus_off_active
+                0x20000040        0x1 CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ *fill*         0x20000041        0x3 
+ .bss.target_speed_rpm
+                0x20000044        0x4 CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .bss.rx_timeout_fault
+                0x20000048        0xc CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .bss.fault_table
+                0x20000054       0x24 CMakeFiles/ecu_coop.elf.dir/app/diagnostics.c.obj
+ .bss.last_cnt  0x20000078        0x2 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+ .bss.flag_100ms
+                0x2000007a        0x1 CMakeFiles/ecu_coop.elf.dir/services/scheduler.c.obj
+ .bss.flag_10ms
+                0x2000007b        0x1 CMakeFiles/ecu_coop.elf.dir/services/scheduler.c.obj
+ .bss.counter_100ms
+                0x2000007c        0x1 CMakeFiles/ecu_coop.elf.dir/services/scheduler.c.obj
+ .bss.counter_10ms
+                0x2000007d        0x1 CMakeFiles/ecu_coop.elf.dir/services/scheduler.c.obj
+ *fill*         0x2000007e        0x2 
+ .bss.s_systick_ms
+                0x20000080        0x4 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+ *(COMMON)
+                0x20000084                        . = ALIGN (0x4)
+                0x20000084                        _ebss = .
+                0x20000084                        __bss_end__ = _ebss
+
+._user_heap_stack
+                0x20000084      0x604 load address 0x08000cb8
+                0x20000088                        . = ALIGN (0x8)
+ *fill*         0x20000084        0x4 
+                0x20000088                        PROVIDE (end = .)
+                [!provide]                        PROVIDE (_end = .)
+                0x20000288                        . = (. + _Min_Heap_Size)
+ *fill*         0x20000088      0x200 
+                0x20000688                        . = (. + _Min_Stack_Size)
+ *fill*         0x20000288      0x400 
+                0x20000688                        . = ALIGN (0x8)
+
+/DISCARD/
+ libc.a(*)
+ libm.a(*)
+ libgcc.a(*)
+OUTPUT(ecu_coop.elf elf32-littlearm)
+LOAD linker stubs
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc.a
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libm.a
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/libgcc.a
+
+.ARM.attributes
+                0x00000000       0x30
+ .ARM.attributes
+                0x00000000       0x22 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crti.o
+ .ARM.attributes
+                0x00000022       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .ARM.attributes
+                0x00000056       0x21 CMakeFiles/ecu_coop.elf.dir/startup_stm32g474xx.s.obj
+ .ARM.attributes
+                0x00000077       0x34 CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+ .ARM.attributes
+                0x000000ab       0x34 CMakeFiles/ecu_coop.elf.dir/app/motor_control.c.obj
+ .ARM.attributes
+                0x000000df       0x34 CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .ARM.attributes
+                0x00000113       0x34 CMakeFiles/ecu_coop.elf.dir/app/pid.c.obj
+ .ARM.attributes
+                0x00000147       0x34 CMakeFiles/ecu_coop.elf.dir/app/ramp.c.obj
+ .ARM.attributes
+                0x0000017b       0x34 CMakeFiles/ecu_coop.elf.dir/app/diagnostics.c.obj
+ .ARM.attributes
+                0x000001af       0x34 CMakeFiles/ecu_coop.elf.dir/services/fault_manager.c.obj
+ .ARM.attributes
+                0x000001e3       0x34 CMakeFiles/ecu_coop.elf.dir/hal/hal_encoder.c.obj
+ .ARM.attributes
+                0x00000217       0x34 CMakeFiles/ecu_coop.elf.dir/hal/hal_pwm.c.obj
+ .ARM.attributes
+                0x0000024b       0x34 CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .ARM.attributes
+                0x0000027f       0x34 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+ .ARM.attributes
+                0x000002b3       0x34 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+ .ARM.attributes
+                0x000002e7       0x34 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+ .ARM.attributes
+                0x0000031b       0x34 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+ .ARM.attributes
+                0x0000034f       0x34 CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .ARM.attributes
+                0x00000383       0x34 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .ARM.attributes
+                0x000003b7       0x34 CMakeFiles/ecu_coop.elf.dir/services/scheduler.c.obj
+ .ARM.attributes
+                0x000003eb       0x34 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+ .ARM.attributes
+                0x0000041f       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)
+ .ARM.attributes
+                0x00000453       0x34 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crtend.o
+ .ARM.attributes
+                0x00000487       0x22 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crtn.o
+
+.comment        0x00000000       0x26
+ .comment       0x00000000       0x26 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/ecu_coop.elf.dir/app/motor_control.c.obj
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/ecu_coop.elf.dir/app/pid.c.obj
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/ecu_coop.elf.dir/app/ramp.c.obj
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/ecu_coop.elf.dir/app/diagnostics.c.obj
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/ecu_coop.elf.dir/services/fault_manager.c.obj
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/ecu_coop.elf.dir/hal/hal_encoder.c.obj
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/ecu_coop.elf.dir/hal/hal_pwm.c.obj
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/ecu_coop.elf.dir/services/scheduler.c.obj
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard/crtend.o
+                                 0x27 (size before relaxing)
+
+.debug_info     0x00000000     0x3a19
+ .debug_info    0x00000000      0x257 CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+ .debug_info    0x00000257      0x3f1 CMakeFiles/ecu_coop.elf.dir/app/motor_control.c.obj
+ .debug_info    0x00000648      0x51b CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .debug_info    0x00000b63      0x13e CMakeFiles/ecu_coop.elf.dir/app/pid.c.obj
+ .debug_info    0x00000ca1       0xe7 CMakeFiles/ecu_coop.elf.dir/app/ramp.c.obj
+ .debug_info    0x00000d88      0x20b CMakeFiles/ecu_coop.elf.dir/app/diagnostics.c.obj
+ .debug_info    0x00000f93      0x214 CMakeFiles/ecu_coop.elf.dir/services/fault_manager.c.obj
+ .debug_info    0x000011a7       0xed CMakeFiles/ecu_coop.elf.dir/hal/hal_encoder.c.obj
+ .debug_info    0x00001294      0x136 CMakeFiles/ecu_coop.elf.dir/hal/hal_pwm.c.obj
+ .debug_info    0x000013ca       0xf9 CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_info    0x000014c3      0x4f2 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+ .debug_info    0x000019b5      0x51f CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+ .debug_info    0x00001ed4      0x53f CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+ .debug_info    0x00002413      0x336 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+ .debug_info    0x00002749      0x70a CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .debug_info    0x00002e53      0x271 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_info    0x000030c4      0x110 CMakeFiles/ecu_coop.elf.dir/services/scheduler.c.obj
+ .debug_info    0x000031d4      0x73a CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+ .debug_info    0x0000390e      0x10b /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)
+
+.debug_abbrev   0x00000000     0x159e
+ .debug_abbrev  0x00000000       0xdd CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+ .debug_abbrev  0x000000dd      0x1e1 CMakeFiles/ecu_coop.elf.dir/app/motor_control.c.obj
+ .debug_abbrev  0x000002be      0x2a3 CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .debug_abbrev  0x00000561       0xf3 CMakeFiles/ecu_coop.elf.dir/app/pid.c.obj
+ .debug_abbrev  0x00000654       0xb7 CMakeFiles/ecu_coop.elf.dir/app/ramp.c.obj
+ .debug_abbrev  0x0000070b      0x13e CMakeFiles/ecu_coop.elf.dir/app/diagnostics.c.obj
+ .debug_abbrev  0x00000849      0x14a CMakeFiles/ecu_coop.elf.dir/services/fault_manager.c.obj
+ .debug_abbrev  0x00000993       0xc4 CMakeFiles/ecu_coop.elf.dir/hal/hal_encoder.c.obj
+ .debug_abbrev  0x00000a57       0xd6 CMakeFiles/ecu_coop.elf.dir/hal/hal_pwm.c.obj
+ .debug_abbrev  0x00000b2d       0xc2 CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_abbrev  0x00000bef      0x116 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+ .debug_abbrev  0x00000d05      0x12b CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+ .debug_abbrev  0x00000e30      0x11d CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+ .debug_abbrev  0x00000f4d       0xb7 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+ .debug_abbrev  0x00001004      0x1ab CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .debug_abbrev  0x000011af       0xb8 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_abbrev  0x00001267       0x85 CMakeFiles/ecu_coop.elf.dir/services/scheduler.c.obj
+ .debug_abbrev  0x000012ec      0x1e9 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+ .debug_abbrev  0x000014d5       0xc9 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)
+
+.debug_aranges  0x00000000      0x348
+ .debug_aranges
+                0x00000000       0x28 CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+ .debug_aranges
+                0x00000028       0x38 CMakeFiles/ecu_coop.elf.dir/app/motor_control.c.obj
+ .debug_aranges
+                0x00000060       0x48 CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .debug_aranges
+                0x000000a8       0x28 CMakeFiles/ecu_coop.elf.dir/app/pid.c.obj
+ .debug_aranges
+                0x000000d0       0x28 CMakeFiles/ecu_coop.elf.dir/app/ramp.c.obj
+ .debug_aranges
+                0x000000f8       0x28 CMakeFiles/ecu_coop.elf.dir/app/diagnostics.c.obj
+ .debug_aranges
+                0x00000120       0x30 CMakeFiles/ecu_coop.elf.dir/services/fault_manager.c.obj
+ .debug_aranges
+                0x00000150       0x28 CMakeFiles/ecu_coop.elf.dir/hal/hal_encoder.c.obj
+ .debug_aranges
+                0x00000178       0x28 CMakeFiles/ecu_coop.elf.dir/hal/hal_pwm.c.obj
+ .debug_aranges
+                0x000001a0       0x28 CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_aranges
+                0x000001c8       0x28 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+ .debug_aranges
+                0x000001f0       0x28 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+ .debug_aranges
+                0x00000218       0x28 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+ .debug_aranges
+                0x00000240       0x28 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+ .debug_aranges
+                0x00000268       0x38 CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .debug_aranges
+                0x000002a0       0x20 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_aranges
+                0x000002c0       0x38 CMakeFiles/ecu_coop.elf.dir/services/scheduler.c.obj
+ .debug_aranges
+                0x000002f8       0x30 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+ .debug_aranges
+                0x00000328       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)
+
+.debug_rnglists
+                0x00000000      0x282
+ .debug_rnglists
+                0x00000000       0x19 CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+ .debug_rnglists
+                0x00000019       0x26 CMakeFiles/ecu_coop.elf.dir/app/motor_control.c.obj
+ .debug_rnglists
+                0x0000003f       0x73 CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .debug_rnglists
+                0x000000b2       0x19 CMakeFiles/ecu_coop.elf.dir/app/pid.c.obj
+ .debug_rnglists
+                0x000000cb       0x19 CMakeFiles/ecu_coop.elf.dir/app/ramp.c.obj
+ .debug_rnglists
+                0x000000e4       0x19 CMakeFiles/ecu_coop.elf.dir/app/diagnostics.c.obj
+ .debug_rnglists
+                0x000000fd       0x1f CMakeFiles/ecu_coop.elf.dir/services/fault_manager.c.obj
+ .debug_rnglists
+                0x0000011c       0x19 CMakeFiles/ecu_coop.elf.dir/hal/hal_encoder.c.obj
+ .debug_rnglists
+                0x00000135       0x19 CMakeFiles/ecu_coop.elf.dir/hal/hal_pwm.c.obj
+ .debug_rnglists
+                0x0000014e       0x19 CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_rnglists
+                0x00000167       0x1a CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+ .debug_rnglists
+                0x00000181       0x1a CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+ .debug_rnglists
+                0x0000019b       0x26 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+ .debug_rnglists
+                0x000001c1       0x19 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+ .debug_rnglists
+                0x000001da       0x36 CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .debug_rnglists
+                0x00000210       0x13 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_rnglists
+                0x00000223       0x25 CMakeFiles/ecu_coop.elf.dir/services/scheduler.c.obj
+ .debug_rnglists
+                0x00000248       0x3a CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+
+.debug_macro    0x00000000    0x1c31d
+ .debug_macro   0x00000000       0x76 CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+ .debug_macro   0x00000076      0xacc CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+ .debug_macro   0x00000b42       0x28 CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+ .debug_macro   0x00000b6a      0x34e CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+ .debug_macro   0x00000eb8       0x1c CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+ .debug_macro   0x00000ed4       0x22 CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+ .debug_macro   0x00000ef6       0xfb CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+ .debug_macro   0x00000ff1     0x1011 CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+ .debug_macro   0x00002002      0x11f CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+ .debug_macro   0x00002121    0x18b8c CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+ .debug_macro   0x0001acad       0x7b CMakeFiles/ecu_coop.elf.dir/app/motor_control.c.obj
+ .debug_macro   0x0001ad28       0x22 CMakeFiles/ecu_coop.elf.dir/app/motor_control.c.obj
+ .debug_macro   0x0001ad4a      0x12c CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .debug_macro   0x0001ae76       0x1c CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .debug_macro   0x0001ae92       0x22 CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .debug_macro   0x0001aeb4       0x60 CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .debug_macro   0x0001af14       0x2a CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .debug_macro   0x0001af3e       0x94 CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .debug_macro   0x0001afd2       0x3c CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .debug_macro   0x0001b00e       0x34 CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .debug_macro   0x0001b042      0x190 CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .debug_macro   0x0001b1d2       0x57 CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .debug_macro   0x0001b229      0x364 CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .debug_macro   0x0001b58d       0x16 CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .debug_macro   0x0001b5a3       0x4a CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .debug_macro   0x0001b5ed       0x34 CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .debug_macro   0x0001b621       0x10 CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .debug_macro   0x0001b631       0x52 CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .debug_macro   0x0001b683      0x1de CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .debug_macro   0x0001b861       0x10 CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .debug_macro   0x0001b871       0x3c CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .debug_macro   0x0001b8ad       0x1b CMakeFiles/ecu_coop.elf.dir/app/pid.c.obj
+ .debug_macro   0x0001b8c8       0x1b CMakeFiles/ecu_coop.elf.dir/app/ramp.c.obj
+ .debug_macro   0x0001b8e3       0x3b CMakeFiles/ecu_coop.elf.dir/app/diagnostics.c.obj
+ .debug_macro   0x0001b91e       0x2d CMakeFiles/ecu_coop.elf.dir/services/fault_manager.c.obj
+ .debug_macro   0x0001b94b       0x2a CMakeFiles/ecu_coop.elf.dir/hal/hal_encoder.c.obj
+ .debug_macro   0x0001b975       0x24 CMakeFiles/ecu_coop.elf.dir/hal/hal_pwm.c.obj
+ .debug_macro   0x0001b999      0x11c CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_macro   0x0001bab5       0x16 CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_macro   0x0001bacb       0x9e CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_macro   0x0001bb69      0x112 CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_macro   0x0001bc7b       0x10 CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_macro   0x0001bc8b       0x16 CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_macro   0x0001bca1       0x16 CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_macro   0x0001bcb7      0x170 CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_macro   0x0001be27       0x76 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+ .debug_macro   0x0001be9d       0x76 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+ .debug_macro   0x0001bf13       0x76 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+ .debug_macro   0x0001bf89       0x76 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+ .debug_macro   0x0001bfff       0xaa CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .debug_macro   0x0001c0a9      0x1d1 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_macro   0x0001c27a       0x2d CMakeFiles/ecu_coop.elf.dir/services/scheduler.c.obj
+ .debug_macro   0x0001c2a7       0x76 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+
+.debug_line     0x00000000     0x2496
+ .debug_line    0x00000000      0x13d CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+ .debug_line    0x0000013d      0x252 CMakeFiles/ecu_coop.elf.dir/app/motor_control.c.obj
+ .debug_line    0x0000038f      0x48b CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .debug_line    0x0000081a       0xe5 CMakeFiles/ecu_coop.elf.dir/app/pid.c.obj
+ .debug_line    0x000008ff       0xe3 CMakeFiles/ecu_coop.elf.dir/app/ramp.c.obj
+ .debug_line    0x000009e2      0x11a CMakeFiles/ecu_coop.elf.dir/app/diagnostics.c.obj
+ .debug_line    0x00000afc      0x15f CMakeFiles/ecu_coop.elf.dir/services/fault_manager.c.obj
+ .debug_line    0x00000c5b       0xd3 CMakeFiles/ecu_coop.elf.dir/hal/hal_encoder.c.obj
+ .debug_line    0x00000d2e       0xee CMakeFiles/ecu_coop.elf.dir/hal/hal_pwm.c.obj
+ .debug_line    0x00000e1c      0x1ce CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_line    0x00000fea      0x20e CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+ .debug_line    0x000011f8      0x222 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+ .debug_line    0x0000141a      0x270 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+ .debug_line    0x0000168a      0x178 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+ .debug_line    0x00001802      0x487 CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .debug_line    0x00001c89      0x367 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_line    0x00001ff0      0x1a5 CMakeFiles/ecu_coop.elf.dir/services/scheduler.c.obj
+ .debug_line    0x00002195      0x1e3 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+ .debug_line    0x00002378      0x11e /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)
+
+.debug_str      0x00000000    0xa2067
+ .debug_str     0x00000000    0xa2067 CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+                              0x9d584 (size before relaxing)
+ .debug_str     0x000a2067        0x0 CMakeFiles/ecu_coop.elf.dir/app/motor_control.c.obj
+                               0x3b9d (size before relaxing)
+ .debug_str     0x000a2067        0x0 CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+                               0x6c3c (size before relaxing)
+ .debug_str     0x000a2067        0x0 CMakeFiles/ecu_coop.elf.dir/app/pid.c.obj
+                               0x2e85 (size before relaxing)
+ .debug_str     0x000a2067        0x0 CMakeFiles/ecu_coop.elf.dir/app/ramp.c.obj
+                               0x2e87 (size before relaxing)
+ .debug_str     0x000a2067        0x0 CMakeFiles/ecu_coop.elf.dir/app/diagnostics.c.obj
+                               0x3a3a (size before relaxing)
+ .debug_str     0x000a2067        0x0 CMakeFiles/ecu_coop.elf.dir/services/fault_manager.c.obj
+                               0x39f1 (size before relaxing)
+ .debug_str     0x000a2067        0x0 CMakeFiles/ecu_coop.elf.dir/hal/hal_encoder.c.obj
+                               0x3955 (size before relaxing)
+ .debug_str     0x000a2067        0x0 CMakeFiles/ecu_coop.elf.dir/hal/hal_pwm.c.obj
+                               0x393c (size before relaxing)
+ .debug_str     0x000a2067        0x0 CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+                               0x7067 (size before relaxing)
+ .debug_str     0x000a2067        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+                              0x9d6fe (size before relaxing)
+ .debug_str     0x000a2067        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+                              0x9d708 (size before relaxing)
+ .debug_str     0x000a2067        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+                              0x9d717 (size before relaxing)
+ .debug_str     0x000a2067        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+                              0x9d68a (size before relaxing)
+ .debug_str     0x000a2067        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+                              0x9dba7 (size before relaxing)
+ .debug_str     0x000a2067        0x0 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+                              0xa0ec6 (size before relaxing)
+ .debug_str     0x000a2067        0x0 CMakeFiles/ecu_coop.elf.dir/services/scheduler.c.obj
+                               0x39b5 (size before relaxing)
+ .debug_str     0x000a2067        0x0 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+                              0x9dc93 (size before relaxing)
+ .debug_str     0x000a2067        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)
+                                0x1fa (size before relaxing)
+
+.debug_frame    0x00000000      0x54c
+ .debug_frame   0x00000000       0x30 CMakeFiles/ecu_coop.elf.dir/mcal/device/system_stm32g4xx.c.obj
+ .debug_frame   0x00000030       0xac CMakeFiles/ecu_coop.elf.dir/app/motor_control.c.obj
+ .debug_frame   0x000000dc       0xa4 CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .debug_frame   0x00000180       0x30 CMakeFiles/ecu_coop.elf.dir/app/pid.c.obj
+ .debug_frame   0x000001b0       0x30 CMakeFiles/ecu_coop.elf.dir/app/ramp.c.obj
+ .debug_frame   0x000001e0       0x3c CMakeFiles/ecu_coop.elf.dir/app/diagnostics.c.obj
+ .debug_frame   0x0000021c       0x40 CMakeFiles/ecu_coop.elf.dir/services/fault_manager.c.obj
+ .debug_frame   0x0000025c       0x38 CMakeFiles/ecu_coop.elf.dir/hal/hal_encoder.c.obj
+ .debug_frame   0x00000294       0x30 CMakeFiles/ecu_coop.elf.dir/hal/hal_pwm.c.obj
+ .debug_frame   0x000002c4       0x30 CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_frame   0x000002f4       0x3c CMakeFiles/ecu_coop.elf.dir/mcal/mcal_pwm.c.obj
+ .debug_frame   0x00000330       0x3c CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+ .debug_frame   0x0000036c       0x38 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_adc.c.obj
+ .debug_frame   0x000003a4       0x30 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_led.c.obj
+ .debug_frame   0x000003d4       0x88 CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .debug_frame   0x0000045c       0x28 CMakeFiles/ecu_coop.elf.dir/app/main.c.obj
+ .debug_frame   0x00000484       0x5c CMakeFiles/ecu_coop.elf.dir/services/scheduler.c.obj
+ .debug_frame   0x000004e0       0x40 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+ .debug_frame   0x00000520       0x2c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)
+
+.debug_loclists
+                0x00000000      0x5b3
+ .debug_loclists
+                0x00000000       0x86 CMakeFiles/ecu_coop.elf.dir/app/motor_control.c.obj
+ .debug_loclists
+                0x00000086      0x1a1 CMakeFiles/ecu_coop.elf.dir/app/com_manager.c.obj
+ .debug_loclists
+                0x00000227       0x6c CMakeFiles/ecu_coop.elf.dir/app/pid.c.obj
+ .debug_loclists
+                0x00000293       0x22 CMakeFiles/ecu_coop.elf.dir/app/ramp.c.obj
+ .debug_loclists
+                0x000002b5       0x40 CMakeFiles/ecu_coop.elf.dir/app/diagnostics.c.obj
+ .debug_loclists
+                0x000002f5       0x3a CMakeFiles/ecu_coop.elf.dir/services/fault_manager.c.obj
+ .debug_loclists
+                0x0000032f       0x1d CMakeFiles/ecu_coop.elf.dir/hal/hal_encoder.c.obj
+ .debug_loclists
+                0x0000034c       0x27 CMakeFiles/ecu_coop.elf.dir/hal/hal_pwm.c.obj
+ .debug_loclists
+                0x00000373       0x29 CMakeFiles/ecu_coop.elf.dir/hal/hal_adc.c.obj
+ .debug_loclists
+                0x0000039c       0x22 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_encoder.c.obj
+ .debug_loclists
+                0x000003be      0x11b CMakeFiles/ecu_coop.elf.dir/mcal/can.c.obj
+ .debug_loclists
+                0x000004d9       0x75 CMakeFiles/ecu_coop.elf.dir/mcal/mcal_systick.c.obj
+ .debug_loclists
+                0x0000054e       0x65 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)

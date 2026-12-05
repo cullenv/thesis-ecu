@@ -1,0 +1,28 @@
+CMakeFiles/ecu_freertos.elf.dir/services/freertos/rtos_scheduler.c.obj: \
+ /home/culle/thesis-ecu/services/freertos/rtos_scheduler.c \
+ /home/culle/thesis-ecu/services/freertos/rtos_scheduler.h \
+ /usr/lib/gcc/arm-none-eabi/14.2.1/include/stdint.h \
+ /home/culle/thesis-ecu/mcal/device/stm32g474xx.h \
+ /home/culle/thesis-ecu/mcal/device/core_cm4.h \
+ /home/culle/thesis-ecu/mcal/device/cmsis_version.h \
+ /home/culle/thesis-ecu/mcal/device/cmsis_compiler.h \
+ /home/culle/thesis-ecu/mcal/device/cmsis_gcc.h \
+ /home/culle/thesis-ecu/mcal/device/mpu_armv7.h \
+ /home/culle/thesis-ecu/mcal/device/system_stm32g4xx.h \
+ /home/culle/thesis-ecu/third_party/FreeRTOS-Kernel/include/FreeRTOS.h \
+ /usr/lib/gcc/arm-none-eabi/14.2.1/include/stddef.h \
+ /home/culle/thesis-ecu/services/freertos/FreeRTOSConfig.h \
+ /home/culle/thesis-ecu/third_party/FreeRTOS-Kernel/include/projdefs.h \
+ /home/culle/thesis-ecu/third_party/FreeRTOS-Kernel/include/portable.h \
+ /home/culle/thesis-ecu/third_party/FreeRTOS-Kernel/include/deprecated_definitions.h \
+ /home/culle/thesis-ecu/third_party/FreeRTOS-Kernel/portable/GCC/ARM_CM4F/portmacro.h \
+ /home/culle/thesis-ecu/third_party/FreeRTOS-Kernel/include/mpu_wrappers.h \
+ /home/culle/thesis-ecu/third_party/FreeRTOS-Kernel/include/task.h \
+ /home/culle/thesis-ecu/third_party/FreeRTOS-Kernel/include/list.h \
+ /home/culle/thesis-ecu/third_party/FreeRTOS-Kernel/include/semphr.h \
+ /home/culle/thesis-ecu/third_party/FreeRTOS-Kernel/include/queue.h \
+ /home/culle/thesis-ecu/third_party/FreeRTOS-Kernel/include/task.h \
+ /home/culle/thesis-ecu/app/motor_control.h \
+ /home/culle/thesis-ecu/app/com_manager.h \
+ /usr/lib/gcc/arm-none-eabi/14.2.1/include/stdbool.h \
+ /home/culle/thesis-ecu/hal/can.h

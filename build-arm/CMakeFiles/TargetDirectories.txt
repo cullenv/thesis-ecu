@@ -1,0 +1,4 @@
+/home/culle/thesis-ecu/build-arm/CMakeFiles/ecu_coop.elf.dir
+/home/culle/thesis-ecu/build-arm/CMakeFiles/ecu_freertos.elf.dir
+/home/culle/thesis-ecu/build-arm/CMakeFiles/edit_cache.dir
+/home/culle/thesis-ecu/build-arm/CMakeFiles/rebuild_cache.dir

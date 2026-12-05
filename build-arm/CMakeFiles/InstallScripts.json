@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/culle/thesis-ecu/build-arm/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
