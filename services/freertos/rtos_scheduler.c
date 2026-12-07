@@ -81,17 +81,16 @@ static void vStatusTask(void *pvParameters)
         /* 1. Snapshot latest measured speed under s_motor_mutex (< 0.5 us window) */
         xSemaphoreTake(s_motor_mutex, portMAX_DELAY);
         float measured_rpm = App_MotorControl_GetMeasuredSpeed();
+        xSemaphoreGive(s_motor_mutex);
+
+        /* 2. Pack consistent fault flags & transmit CAN 0x101 + bench frame under s_com_mutex */
+        xSemaphoreTake(s_com_mutex, portMAX_DELAY);
         COM_SendStatus(measured_rpm, 0U);
         Bench_SendTelemetryStep(
             (uint16_t)RTOS_GetMotorTaskStackHWM(),
             (uint16_t)RTOS_GetCommsTaskStackHWM(),
             (uint16_t)RTOS_GetStatusTaskStackHWM(),
             (uint16_t)xPortGetMinimumEverFreeHeapSize());
-        xSemaphoreGive(s_motor_mutex);
-
-        /* 2. Pack consistent fault flags & transmit CAN 0x101 under s_com_mutex */
-        xSemaphoreTake(s_com_mutex, portMAX_DELAY);
-        COM_SendStatus(measured_rpm, 0U);
         xSemaphoreGive(s_com_mutex);
 
         vTaskDelayUntil(&last_wake, period);
@@ -172,4 +171,9 @@ void vApplicationMallocFailedHook(void)
     for (;;)
     {
     }
+}
+
+void vApplicationTickHook(void)
+{
+    Bench_MarkTickRelease();
 }
