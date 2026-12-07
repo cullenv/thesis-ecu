@@ -7,6 +7,7 @@
 #include "scheduler.h"
 #include "diagnostics.h"
 #include "motor_control.h"
+#include "bench.h"
 #include <stdint.h>
 
 extern void MCAL_SysTick_Init(uint32_t sysclk_hz);
@@ -26,6 +27,7 @@ int main(void)
     Diagnostics_Init();
     App_MotorControl_Init();
     COM_Init(50U); /* 50 * 10 ms = 500 ms RX timeout failsafe */
+    Bench_Init();
     Scheduler_Init();
 
     while (1)
@@ -33,12 +35,15 @@ int main(void)
         if (Scheduler_Is10msTaskDue()) {
             COM_ProcessRx();
             App_MotorControl_SetTargetSpeed(COM_GetTargetSpeed());
+            Bench_EnterMotorTask();
             App_MotorControl_Task();
+            Bench_ExitMotorTask();
         }
 
         if (Scheduler_Is100msTaskDue()) {
             MCAL_DebugLED_Toggle();
             COM_SendStatus(App_MotorControl_GetMeasuredSpeed(), 0U);
+            Bench_SendTelemetryStep(0U, 0U, 0U, 0U);
         }
     }
 

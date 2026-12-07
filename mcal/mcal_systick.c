@@ -1,5 +1,6 @@
 #include "stm32g474xx.h"
 #include <stdint.h>
+#include "bench.h"
 
 static volatile uint32_t s_systick_ms = 0U;
 
@@ -18,7 +19,7 @@ extern void Scheduler_UpdateTick(void);
 
 void SysTick_Handler(void)
 {
-    // 1 ms
     s_systick_ms++;
+    Bench_MarkTickRelease();
     Scheduler_UpdateTick();
 }

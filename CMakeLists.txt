@@ -48,6 +48,7 @@ else()
         app/ramp.c
         app/diagnostics.c
         services/fault_manager.c
+        services/bench.c
         hal/hal_encoder.c
         hal/hal_pwm.c
         hal/hal_adc.c
@@ -56,6 +57,7 @@ else()
         mcal/mcal_adc.c
         mcal/mcal_led.c
         mcal/can.c
+        mcal/mcal_dwt.c
     )
 
     function(configure_ecu_target TARGET_NAME)
